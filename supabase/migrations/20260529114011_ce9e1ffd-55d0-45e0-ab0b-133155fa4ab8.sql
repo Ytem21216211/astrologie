@@ -1,0 +1,1 @@
+ALTER TABLE public.submissions ADD COLUMN IF NOT EXISTS tier text NOT NULL DEFAULT 'decouverte';
